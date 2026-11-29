@@ -1,2 +1,4 @@
-:HL["/_next/static/chunks/3aw84df_7hruc.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"slug","param":{"type":"c","key":"tools/transparent-png-checker","siblings":["asset-studio","dressmaker-game"]},"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"esL3wYETKL_7oa3SS0tQw"}
+:HL["/_next/static/css/8e6e9420bc74b05e.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"c","k":"tools/transparent-png-checker","s":["_not-found","_global-error","asset-studio","dressmaker-game","icon.png","robots.txt","sitemap.xml"]},"h":65600,"c":"$Q2"}]]
+0:{"b":"xYN8cOJBCXUzuMKk9PfIg","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
